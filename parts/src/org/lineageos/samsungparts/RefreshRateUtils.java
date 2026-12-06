@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.galaxym12.samsungparts;
+package org.lineageos.samsungparts;
 
 import android.content.ContentResolver;
 import android.content.Context;
